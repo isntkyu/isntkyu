@@ -4,7 +4,7 @@
 <br />
 
 ---
-### Velog Total Views: 20,342 (auto-updated 2026-11-30 by Github Action)
+### Velog Total Views: 20,347 (auto-updated 2026-12-01 by Github Action)
 
 ---
 
